@@ -7,7 +7,7 @@ const port = process.env.PORT || 8000;
 
 const app = createApp();
 
-(async () => {
+void (async () => {
   try {
     await sequelize.authenticate();
     console.log("Database connection successful");
