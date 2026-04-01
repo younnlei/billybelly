@@ -3,9 +3,11 @@ import helmet from "helmet";
 import bodyParser from "body-parser";
 import cors from "cors";
 import nocache from "nocache";
+import router from './routes'
 
 const createApp = () => {
   const app = express();
+  app.use("/", router)
 
   // Load up some handy middleware
   app.use(helmet());

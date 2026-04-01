@@ -4,7 +4,7 @@ import * as models from "../models";
 class CaregiverController {
   async findAll(_req: Request, res: Response) {
     try {
-      const caregivers = await models.Caregivers.findAll();
+      const caregivers = await models.caregivers.findAll();
       res.status(200).send({
         status: "success",
         results: caregivers.length,
